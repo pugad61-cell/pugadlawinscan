@@ -1,6 +1,6 @@
-EDUKASANAYAN SCAN 0.9.1
-Back up records privately in Item analysis before updating. Extract this ZIP and upload all six files to the same GitHub repository root, replacing the old files. Commit changes. Keep the same website URL and browser profile to retain local records. Reopen online and refresh until Version 0.9.1 appears; test offline after successful caching. Do not upload student records or backups. Scanner and scoring logic retained. Mobile camera and printing require device testing.
-
-Version 0.9.2: Optional test parts in Exams; add 2–10 parts, 200 total items maximum. Select continuous or restarted numbering. Part codes A, B etc distinguish items in printed sheets, Excel templates and reports. Reprint multipart sheets. Same choices and scoring mode across all parts. Back up before updating.
-
-Version 0.9.3: Set 1–10 choices per test part. One choice means a teacher-marked A bubble (credit/zero); no handwriting recognition. Automatic saving is disabled for exams with one-choice items. Reprint changed layouts. Weighted Excel rows must leave unused choice columns empty.
+EduKasanayan Scan 0.9.5 — Focused assessment analytics
+Back up records first. Upload all six files to the existing GitHub Pages repository root. Reopen online to update.
+New exams: traditional and weighted scanned parts; no new manual/essay parts. Existing manual parts are retained for compatibility, but excluded from scanned item, competency and MPS statistics.
+Results > Set optional additional score maximum. Set 0 to disable. Enter each student's additional points after scanning; blank means pending, not zero. Combined Scores Excel tab and CSV show separate totals. Existing scores remain when rescanning a student.
+Exam setup: save/select an examination, then set school year, quarter and subject. Dashboard and roster/results have search fields. Existing class-list reuse retained; independent permanent class database not yet added.
+Device camera, actual offline caching, Excel opening and backup/restore should be tested on your devices before using real records.
