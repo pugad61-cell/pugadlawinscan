@@ -1,8 +1,5 @@
-EduKasanayan Scan 0.9.5 — Focused assessment analytics
-Back up records first. Upload all six files to the existing GitHub Pages repository root. Reopen online to update.
-New exams: traditional and weighted scanned parts; no new manual/essay parts. Existing manual parts are retained for compatibility, but excluded from scanned item, competency and MPS statistics.
-Results > Set optional additional score maximum. Set 0 to disable. Enter each student's additional points after scanning; blank means pending, not zero. Combined Scores Excel tab and CSV show separate totals. Existing scores remain when rescanning a student.
-Exam setup: save/select an examination, then set school year, quarter and subject. Dashboard and roster/results have search fields. Existing class-list reuse retained; independent permanent class database not yet added.
-Device camera, actual offline caching, Excel opening and backup/restore should be tested on your devices before using real records.
-
-Version 0.9.6: test-part dividers and live camera status. Saved status requires successful local storage. Camera and print layout require physical testing.
+EduKasanayan Scan 0.9.7 — camera stability and student grouping
+Upload all six files to the existing GitHub Pages root. Back up records first. Existing storage key and sheet coordinates unchanged.
+Scan > Student arrangement: alphabetical or gender groups, each alphabetical. Class List: optional Gender column (Male/Female/Other/blank); old templates supported. Edit gender in Class list. Use Last name, First name for surname ordering.
+Camera: keep all four markers visible, hold still, avoid glare. Try 0.5 seconds stable duration. Automatic capture uses the same buffered frame for marker detection and recognition. Automatic saving is still separately enabled and guarded. Review all uncertain answers. Use Capture & detect or photo upload as fallback.
+Device testing on iOS required; no claim of verified iPhone fix.
