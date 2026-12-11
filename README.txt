@@ -17,3 +17,5 @@ Version 0.9.9.10: detailed results first, individual review and manual entry col
 Version 0.9.9.11: inline student editor below selected row; separate enrollment and roster membership; concise help and inline additional score settings. Back up before updating.
 
 Version 0.9.9.12: removes additional score controls and combined score exports; legacy values remain in backups. Automatically links unambiguous saved students; name conflicts require review. No scanner changes.
+
+Version 0.9.9.13: Edit answers in Results; original responses and correction history stay in backups. Contextual hints disappear after five seconds.
