@@ -1,1 +1,3 @@
-Version 0.9.8.1: prominent scanner identity controls and individual saved-result cards. Back up existing data before uploading all six files to the same GitHub Pages repository. No storage key changes. Test on device.
+Version 0.9.9: section selector and LOA frequency reports. Select section before scanning. Personalized sheets must match section. Back up before updating. Upload all six files to existing GitHub Pages repository. Test on device. LOA reports use saved results only, with computed values, not the original workbook formulas.
+
+Version 0.9.9.1: LOA report includes answer letter frequency and individual student answer letters, alongside numeric scores.
