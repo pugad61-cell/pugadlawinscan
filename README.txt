@@ -5,3 +5,5 @@ Version 0.9.9.1: LOA report includes answer letter frequency and individual stud
 Version 0.9.9.3: flashlight toggle below live camera preview, supported only when the active camera track exposes torch capability. Flash defaults off and stops with camera. No changes to scoring or saved data.
 
 Flash control is always visible above the camera; actual torch support depends on device/browser.
+
+Version 0.9.9.4: flashlight Off / On / Auto. Auto requests continuous light after sustained darkness or repeated marker misses in dim conditions; light stays on until Off or camera stop to avoid oscillation. Works only on supported camera tracks. Test physically before use.
