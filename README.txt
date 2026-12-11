@@ -2,4 +2,6 @@ Version 0.9.9: section selector and LOA frequency reports. Select section before
 
 Version 0.9.9.1: LOA report includes answer letter frequency and individual student answer letters, alongside numeric scores.
 
-Version 0.9.9.2: flashlight toggle below live camera preview, supported only when the active camera track exposes torch capability. Flash defaults off and stops with camera. No changes to scoring or saved data.
+Version 0.9.9.3: flashlight toggle below live camera preview, supported only when the active camera track exposes torch capability. Flash defaults off and stops with camera. No changes to scoring or saved data.
+
+Flash control is always visible above the camera; actual torch support depends on device/browser.
