@@ -1,3 +1,5 @@
 Version 0.9.9: section selector and LOA frequency reports. Select section before scanning. Personalized sheets must match section. Back up before updating. Upload all six files to existing GitHub Pages repository. Test on device. LOA reports use saved results only, with computed values, not the original workbook formulas.
 
 Version 0.9.9.1: LOA report includes answer letter frequency and individual student answer letters, alongside numeric scores.
+
+Version 0.9.9.2: flashlight toggle below live camera preview, supported only when the active camera track exposes torch capability. Flash defaults off and stops with camera. No changes to scoring or saved data.
