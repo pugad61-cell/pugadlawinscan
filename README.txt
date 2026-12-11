@@ -13,3 +13,7 @@ Version 0.9.9.9: flashlight Off / On / Auto. Auto requests continuous light afte
 0.9.9.9: Results section selector, unified class list, optional manual IDs, explicit recovery of previously scanned roster entries. Back up before updating.
 
 Version 0.9.9.10: detailed results first, individual review and manual entry collapsed, student edits routed to inline class management form. Back up before updating.
+
+Version 0.9.9.11: inline student editor below selected row; separate enrollment and roster membership; concise help and inline additional score settings. Back up before updating.
+
+Version 0.9.9.12: removes additional score controls and combined score exports; legacy values remain in backups. Automatically links unambiguous saved students; name conflicts require review. No scanner changes.
