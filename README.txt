@@ -8,3 +8,5 @@ Edit an existing class: Classes > Choose class > Edit class school year. Updates
 Assessment history: Classes > Choose class > Assessment history beside a student. Uses linked identities in the same school year and section, includes missing results separately, and exports Excel. Historical records lack reliable test dates; saved exam order is used. No cross-year identity guessing.
 
 Version 0.9.9.22: Reports > Comparative assessment & intervention tracking. Select two assessments in the current section/year. Paired MPS and percentage-point gains use unique linked students with both scores. Export comparison separately. No data migration or score changes.
+
+Version 0.9.9.23: Classes > Privacy & protected backups. AES-256-GCM with PBKDF2-SHA256 (600000 iterations), random salt and IV. Live browser data and ordinary exports remain unencrypted. Requires HTTPS and Web Crypto. Keep the password separately; no recovery mechanism.
