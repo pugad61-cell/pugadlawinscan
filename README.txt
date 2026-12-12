@@ -6,3 +6,5 @@ Exam participants: Save exam setup, then choose participants below Answer Key. S
 Edit an existing class: Classes > Choose class > Edit class school year. Updates linked exam school years without copying scores. If destination exists, review the preview and explicitly confirm Merge classes and save. Same IDs with conflicting identities block merging; similar names with distinct IDs remain separate. Exam rosters and results are preserved.
 
 Assessment history: Classes > Choose class > Assessment history beside a student. Uses linked identities in the same school year and section, includes missing results separately, and exports Excel. Historical records lack reliable test dates; saved exam order is used. No cross-year identity guessing.
+
+Version 0.9.9.22: Reports > Comparative assessment & intervention tracking. Select two assessments in the current section/year. Paired MPS and percentage-point gains use unique linked students with both scores. Export comparison separately. No data migration or score changes.
