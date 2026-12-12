@@ -1,6 +1,8 @@
-EduKasanayan Scan v0.9.9.19 — permanent classes (pilot)
+EduKasanayan Scan v0.9.9.21 — permanent classes (pilot)
 Upload all six files to the existing GitHub Pages root. Back up before upgrading. Classes are local to this device, organized by school year and section. Existing unclassified exams remain in an unclassified year. New exams can select a saved class. Class-level edits share details; exam-level deletion retains permanent profile but excludes it from that exam. Legacy backups accepted; new backups contain exams and classes and require this version to restore. Keep original v0.9.9.14 backup for rollback. Do not upload student data to GitHub.
 
 Exam participants: Save exam setup, then choose participants below Answer Key. Select all active, manually select, or reuse an earlier exam selection. Saved results cannot be deselected.
 
 Edit an existing class: Classes > Choose class > Edit class school year. Updates linked exam school years without copying scores. If destination exists, review the preview and explicitly confirm Merge classes and save. Same IDs with conflicting identities block merging; similar names with distinct IDs remain separate. Exam rosters and results are preserved.
+
+Assessment history: Classes > Choose class > Assessment history beside a student. Uses linked identities in the same school year and section, includes missing results separately, and exports Excel. Historical records lack reliable test dates; saved exam order is used. No cross-year identity guessing.
