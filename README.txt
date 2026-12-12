@@ -1,4 +1,4 @@
-EduKasanayan Scan v0.9.9.21 — permanent classes (pilot)
+EduKasanayan Scan v0.9.9.24 — permanent classes (pilot)
 Upload all six files to the existing GitHub Pages root. Back up before upgrading. Classes are local to this device, organized by school year and section. Existing unclassified exams remain in an unclassified year. New exams can select a saved class. Class-level edits share details; exam-level deletion retains permanent profile but excludes it from that exam. Legacy backups accepted; new backups contain exams and classes and require this version to restore. Keep original v0.9.9.14 backup for rollback. Do not upload student data to GitHub.
 
 Exam participants: Save exam setup, then choose participants below Answer Key. Select all active, manually select, or reuse an earlier exam selection. Saved results cannot be deselected.
@@ -10,3 +10,5 @@ Assessment history: Classes > Choose class > Assessment history beside a student
 Version 0.9.9.22: Reports > Comparative assessment & intervention tracking. Select two assessments in the current section/year. Paired MPS and percentage-point gains use unique linked students with both scores. Export comparison separately. No data migration or score changes.
 
 Version 0.9.9.23: Classes > Privacy & protected backups. AES-256-GCM with PBKDF2-SHA256 (600000 iterations), random salt and IV. Live browser data and ordinary exports remain unencrypted. Requires HTTPS and Web Crypto. Keep the password separately; no recovery mechanism.
+
+Version 0.9.9.24: Classes > bottom > Backup & restore. Ordinary backup and restore first; Advanced security is collapsed by default. Encryption unchanged.
