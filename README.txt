@@ -16,3 +16,5 @@ Version 0.9.9.24: Classes > bottom > Backup & restore. Ordinary backup and resto
 Version 0.9.9.26: Visual refinement, Classes navigation icon, keyboard-focusable scrolling tables and responsive spacing. Backup controls remain at bottom. No scoring, storage or camera changes.
 
 Version 0.9.9.26: More > User guide, searchable offline instructions, accessible before an exam is created.
+
+Version 0.9.9.27: QA candidate. Updated cache cleanup to remove v0.9.9.26 cache. No scoring or data schema changes. Browser and physical scanning tests required before public release.
