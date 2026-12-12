@@ -20,3 +20,5 @@ Version 0.9.9.26: More > User guide, searchable offline instructions, accessible
 Version 0.9.9.28: QA candidate. Updated cache cleanup to remove v0.9.9.26 cache. No scoring or data schema changes. Browser and physical scanning tests required before public release.
 
 0.9.9.28: Classes now supports blank Excel templates, selected-class export and additive import. Student IDs are hidden from ordinary class list workbooks. Existing rows are retained; edit existing details in the app. Combined answer-key workbook retains its legacy format.
+
+Version 0.9.9.29: Class lists, participant selection and Excel class list exports sorted by gender (Male, Female, Other, Not specified), then alphabetically by stored student name. Existing identities and scores unchanged.
